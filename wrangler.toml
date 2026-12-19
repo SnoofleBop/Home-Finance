@@ -1,0 +1,13 @@
+name = "home-finance"
+main = "worker.js"
+compatibility_date = "2026-12-19"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "home-finance"
+database_id = "dfddf90b-7cec-4953-b62f-3a95ec0a86c1"
